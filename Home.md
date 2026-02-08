@@ -1,3 +1,3 @@
 Welcome to the Sq wiki!
 
-[API Overview](/lib/Sq/API.pod)
+[API Overview](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/API.pod)
