@@ -4,6 +4,12 @@
 * [API Overview](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/API.pod)
 * [[Why Sq|why-sq]]
 
+# Type System
+
+1. [Intro](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Type/00-Intro.pod)
+2. [Signature](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Type/01-Signature.pod)
+3. [Tuples](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Type/02-Tuple.pod)
+
 # Parser
 
 1. [Intro](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Parser/00-intro.pod)
