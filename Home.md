@@ -1,9 +1,8 @@
-* [[Why Sq|why-sq]]
-* [API Overview](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/API.pod)
-
 # Intro / Tutorials
 
-* [Loading](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Internal/Loading.md) started as describing how Sq loads, now is more like an Intro into Sq. Need to change that.
+* [Intro](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Intro/00-Overview.md)
+* [API Overview](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/API.pod)
+* [[Why Sq|why-sq]]
 
 # Parser
 
