@@ -4,6 +4,11 @@
 * [API Overview](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/API.pod)
 * [[Why Sq|why-sq]]
 
+# Sequences (Seq)
+
+* [Seq or Array](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/SeqOrArray.pod)
+* [Seq->from_sub](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/FromSub.pod)
+
 # Type System
 
 1. [Intro](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Type/00-Intro.pod)
@@ -19,11 +24,6 @@
 
 * [Parsing Numbers with suffixes](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Parser/NumberSuffix.pod)
 
-# Sequences (Seq)
-
-* [Seq or Array](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/SeqOrArray.pod)
-* [Seq->from_sub](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/FromSub.pod)
-
 # Concepts
 
 * [Combinators](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Concepts/Combinators.md)
@@ -36,7 +36,6 @@
 # Mixed
 
 * [Moose Traits vs Sq](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/MooseTraitVSSq.pod)
-* []()
 
 # Examples
 
