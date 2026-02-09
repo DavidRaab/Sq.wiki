@@ -19,6 +19,11 @@
 
 * [Parsing Numbers with suffixes](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Parser/NumberSuffix.pod)
 
+# Sequences (Seq)
+
+* [Seq or Array](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/SeqOrArray.pod)
+* [Seq->from_sub](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/FromSub.pod)
+
 # Concepts
 
 * [Combinators](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Concepts/Combinators.md)
@@ -27,6 +32,11 @@
 * [Immutability](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Concepts/Immutability.pod)
 * [Option](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Concepts/Option.md)
 * [Statics](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/Concepts/Statics.pod)
+
+# Mixed
+
+* [Moose Traits vs Sq](https://github.com/DavidRaab/Sq/blob/master/lib/Sq/Manual/MooseTraitVSSq.pod)
+* []()
 
 # Examples
 
